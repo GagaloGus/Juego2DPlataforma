@@ -8,6 +8,7 @@ ScriptedImporter:
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
+  importerVersion: 2
   textureImporterSettings:
     alphaSource: 1
     mipMapMode: 0
@@ -83,6 +84,8 @@ ScriptedImporter:
     generateAnimationClips: 1
     addSortingGroup: 1
     addShadowCasters: 0
+    generateIndividualEvents: 1
+    generateSpriteAtlas: 1
   asepriteImporterSettings:
     fileImportMode: 1
     importHiddenLayers: 0
@@ -96,6 +99,8 @@ ScriptedImporter:
     generateAnimationClips: 1
     addSortingGroup: 1
     addShadowCasters: 0
+    generateIndividualEvents: 1
+    generateSpriteAtlas: 1
   importFileNodeState: 1
   platformSettingsDirtyTick: 0
   textureAssetName: 
@@ -105,6 +110,7 @@ ScriptedImporter:
     pivot: {x: 0, y: 0}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 0
@@ -126,6 +132,7 @@ ScriptedImporter:
     pivot: {x: 0.5063291, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 95
@@ -146,6 +153,7 @@ ScriptedImporter:
     pivot: {x: 0.5063291, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 182
@@ -166,6 +174,7 @@ ScriptedImporter:
     pivot: {x: 0.5063291, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 269
@@ -186,6 +195,7 @@ ScriptedImporter:
     pivot: {x: 0.50617284, y: -0.1978022}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 890
@@ -206,6 +216,7 @@ ScriptedImporter:
     pivot: {x: 0.5063291, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 356
@@ -226,6 +237,7 @@ ScriptedImporter:
     pivot: {x: 0.5063291, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 443
@@ -246,6 +258,7 @@ ScriptedImporter:
     pivot: {x: 0.47826087, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 821
@@ -266,6 +279,7 @@ ScriptedImporter:
     pivot: {x: 0.47826087, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 898
@@ -286,6 +300,7 @@ ScriptedImporter:
     pivot: {x: 0.47142857, y: -0.1978022}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 665
@@ -306,6 +321,7 @@ ScriptedImporter:
     pivot: {x: 0.46575344, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 424
@@ -326,6 +342,7 @@ ScriptedImporter:
     pivot: {x: 0.4698795, y: -0.19354838}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -346,6 +363,7 @@ ScriptedImporter:
     pivot: {x: 0.48387095, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -366,6 +384,7 @@ ScriptedImporter:
     pivot: {x: 0.48387095, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 105
@@ -386,6 +405,7 @@ ScriptedImporter:
     pivot: {x: 0.4698795, y: -0.1978022}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 708
@@ -406,6 +426,7 @@ ScriptedImporter:
     pivot: {x: 0.46575344, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 505
@@ -426,6 +447,7 @@ ScriptedImporter:
     pivot: {x: 0.47142857, y: -0.19354838}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -446,6 +468,7 @@ ScriptedImporter:
     pivot: {x: 0.5063291, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 530
@@ -466,6 +489,7 @@ ScriptedImporter:
     pivot: {x: 0.4666667, y: -0.1978022}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 610
@@ -486,6 +510,7 @@ ScriptedImporter:
     pivot: {x: 0.47311825, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 206
@@ -506,6 +531,7 @@ ScriptedImporter:
     pivot: {x: 0.43010753, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 307
@@ -526,6 +552,7 @@ ScriptedImporter:
     pivot: {x: 0.41935483, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 408
@@ -546,6 +573,7 @@ ScriptedImporter:
     pivot: {x: 0.41935483, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 509
@@ -566,6 +594,7 @@ ScriptedImporter:
     pivot: {x: 0.6691177, y: -0.20930232}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 296
@@ -586,6 +615,7 @@ ScriptedImporter:
     pivot: {x: 0.67391306, y: -0.20930232}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -606,6 +636,7 @@ ScriptedImporter:
     pivot: {x: 0.67391306, y: -0.20930232}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 150
@@ -626,6 +657,7 @@ ScriptedImporter:
     pivot: {x: 0.6385542, y: -0.20224719}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 799
@@ -646,6 +678,7 @@ ScriptedImporter:
     pivot: {x: 0.5686274, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 965
@@ -666,6 +699,7 @@ ScriptedImporter:
     pivot: {x: 0.51785713, y: -0.19354838}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 157
@@ -686,6 +720,7 @@ ScriptedImporter:
     pivot: {x: 0.57746476, y: -0.2}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 586
@@ -706,6 +741,7 @@ ScriptedImporter:
     pivot: {x: 0.5063291, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 617
@@ -726,6 +762,7 @@ ScriptedImporter:
     pivot: {x: 0.49367085, y: -0.1978022}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 878
@@ -746,6 +783,7 @@ ScriptedImporter:
     pivot: {x: 0.4736842, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -766,6 +804,7 @@ ScriptedImporter:
     pivot: {x: 0.42105258, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 88
@@ -786,6 +825,7 @@ ScriptedImporter:
     pivot: {x: 0.40789476, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 172
@@ -806,6 +846,7 @@ ScriptedImporter:
     pivot: {x: 0.42105258, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 256
@@ -826,6 +867,7 @@ ScriptedImporter:
     pivot: {x: 0.4736842, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 340
@@ -846,6 +888,7 @@ ScriptedImporter:
     pivot: {x: 0.5063291, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 704
@@ -866,6 +909,7 @@ ScriptedImporter:
     pivot: {x: 0.5063291, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 791
@@ -886,6 +930,7 @@ ScriptedImporter:
     pivot: {x: 0.51428574, y: -0.1978022}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 743
@@ -906,6 +951,7 @@ ScriptedImporter:
     pivot: {x: 0.52238804, y: -0.19565217}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 82
@@ -926,6 +972,7 @@ ScriptedImporter:
     pivot: {x: 0.47826087, y: -0.20224719}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 364
@@ -946,6 +993,7 @@ ScriptedImporter:
     pivot: {x: 0.44117647, y: -0.2}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 254
@@ -966,6 +1014,7 @@ ScriptedImporter:
     pivot: {x: 0.48275867, y: -0.2}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 130
@@ -986,6 +1035,7 @@ ScriptedImporter:
     pivot: {x: 0.4745763, y: -0.2}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -1006,6 +1056,7 @@ ScriptedImporter:
     pivot: {x: 0.48672563, y: -0.21794872}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 748
@@ -1026,6 +1077,7 @@ ScriptedImporter:
     pivot: {x: 0.5276074, y: -0.21794872}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 386
@@ -1046,6 +1098,7 @@ ScriptedImporter:
     pivot: {x: 0.5027322, y: -0.21794872}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -1066,6 +1119,7 @@ ScriptedImporter:
     pivot: {x: 0.5027322, y: -0.23287672}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 195
@@ -1086,6 +1140,7 @@ ScriptedImporter:
     pivot: {x: 0.5027322, y: -0.3090909}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 557
@@ -1106,6 +1161,7 @@ ScriptedImporter:
     pivot: {x: 0.4720497, y: -1}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 441
@@ -1126,6 +1182,7 @@ ScriptedImporter:
     pivot: {x: 0.47741935, y: -1.1428572}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 557
@@ -1146,6 +1203,7 @@ ScriptedImporter:
     pivot: {x: 0.4761905, y: -1}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 869
@@ -1166,6 +1224,7 @@ ScriptedImporter:
     pivot: {x: 0.4761905, y: -1}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 869
@@ -1182,432 +1241,491 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 869, y: 27}
   spriteSheetImportData: []
+  tileSetImportData: []
   asepriteLayers:
   - layerIndex: 0
-    guid: 1902017263
+    uuid:
+      value0: 1432840555
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 1432840555
     name: frost_guardian_free
     layerFlags: 0
     layerType: 0
     blendMode: 0
     cells:
-    - name: frost_guardian_free_Frame_0
+    - name: Frame_0
       frameIndex: 0
+      additiveSortOrder: 0
       cellRect:
         x: 56
         y: 18
         width: 79
         height: 92
       spriteId: eb2ff4f21ad2ce94881373e29f474528
-    - name: frost_guardian_free_Frame_1
+    - name: Frame_1
       frameIndex: 1
+      additiveSortOrder: 0
       cellRect:
         x: 56
         y: 18
         width: 79
         height: 92
       spriteId: 26f586c21918dd1408cc6953cfc444d3
-    - name: frost_guardian_free_Frame_2
+    - name: Frame_2
       frameIndex: 2
+      additiveSortOrder: 0
       cellRect:
         x: 56
         y: 18
         width: 79
         height: 92
       spriteId: 17b1fea16a3514d47802f90e686427f5
-    - name: frost_guardian_free_Frame_3
+    - name: Frame_3
       frameIndex: 3
+      additiveSortOrder: 0
       cellRect:
         x: 55
         y: 18
         width: 81
         height: 91
       spriteId: 4f01dd40d242f7f42b49bbc3309b9134
-    - name: frost_guardian_free_Frame_4
+    - name: Frame_4
       frameIndex: 4
+      additiveSortOrder: 0
       cellRect:
         x: 56
         y: 18
         width: 79
         height: 92
       spriteId: 6582670a125b46445ba9e4f56923e8e1
-    - name: frost_guardian_free_Frame_5
+    - name: Frame_5
       frameIndex: 5
+      additiveSortOrder: 0
       cellRect:
         x: 56
         y: 18
         width: 79
         height: 92
       spriteId: 971d0b07a434f2a4cb10fef847071c60
-    - name: frost_guardian_free_Frame_6
+    - name: Frame_6
       frameIndex: 6
+      additiveSortOrder: 0
       cellRect:
         x: 63
         y: 18
         width: 69
         height: 92
       spriteId: c59b2b9c6fd09164f91611cfec570e43
-    - name: frost_guardian_free_Frame_7
+    - name: Frame_7
       frameIndex: 7
+      additiveSortOrder: 0
       cellRect:
         x: 63
         y: 18
         width: 69
         height: 92
       spriteId: 40667889a1e5f6149ad43bb9c71d6c4f
-    - name: frost_guardian_free_Frame_8
+    - name: Frame_8
       frameIndex: 8
+      additiveSortOrder: 0
       cellRect:
         x: 63
         y: 18
         width: 70
         height: 91
       spriteId: 3fbb988fc3d92544293c852fc81975e0
-    - name: frost_guardian_free_Frame_9
+    - name: Frame_9
       frameIndex: 9
+      additiveSortOrder: 0
       cellRect:
         x: 62
         y: 18
         width: 73
         height: 92
       spriteId: f3a16d772b32c49498445f20b79e1168
-    - name: frost_guardian_free_Frame_10
+    - name: Frame_10
       frameIndex: 10
+      additiveSortOrder: 0
       cellRect:
         x: 57
         y: 18
         width: 83
         height: 93
       spriteId: 2c2723786f339a840a83443f9bc328fc
-    - name: frost_guardian_free_Frame_11
+    - name: Frame_11
       frameIndex: 11
+      additiveSortOrder: 0
       cellRect:
         x: 51
         y: 18
         width: 93
         height: 92
       spriteId: 218b9e77aee3a8d41a7885422eae6986
-    - name: frost_guardian_free_Frame_12
+    - name: Frame_12
       frameIndex: 12
+      additiveSortOrder: 0
       cellRect:
         x: 51
         y: 18
         width: 93
         height: 92
       spriteId: cbe71c40d18998942849cb1d25e143b9
-    - name: frost_guardian_free_Frame_13
+    - name: Frame_13
       frameIndex: 13
+      additiveSortOrder: 0
       cellRect:
         x: 57
         y: 18
         width: 83
         height: 91
       spriteId: f7554e7f75cd65e4b99c67396602a159
-    - name: frost_guardian_free_Frame_14
+    - name: Frame_14
       frameIndex: 14
+      additiveSortOrder: 0
       cellRect:
         x: 62
         y: 18
         width: 73
         height: 92
       spriteId: 86653a0e8912fb446a3839dcf9df2c86
-    - name: frost_guardian_free_Frame_15
+    - name: Frame_15
       frameIndex: 15
+      additiveSortOrder: 0
       cellRect:
         x: 63
         y: 18
         width: 70
         height: 93
       spriteId: e448de86dddfb1347ba04381cc44cf45
-    - name: frost_guardian_free_Frame_16
+    - name: Frame_16
       frameIndex: 16
+      additiveSortOrder: 0
       cellRect:
         x: 56
         y: 18
         width: 79
         height: 92
       spriteId: 0dbecea6415ac174983f8653fd119b5d
-    - name: frost_guardian_free_Frame_17
+    - name: Frame_17
       frameIndex: 17
+      additiveSortOrder: 0
       cellRect:
         x: 54
         y: 18
         width: 90
         height: 91
       spriteId: 7dac69075c2dbeb44b2e913934f1a22e
-    - name: frost_guardian_free_Frame_18
+    - name: Frame_18
       frameIndex: 18
+      additiveSortOrder: 0
       cellRect:
         x: 52
         y: 18
         width: 93
         height: 92
       spriteId: 41ed7b87bc9e6754eaac37fb63347f97
-    - name: frost_guardian_free_Frame_19
+    - name: Frame_19
       frameIndex: 19
+      additiveSortOrder: 0
       cellRect:
         x: 56
         y: 18
         width: 93
         height: 92
       spriteId: 4241db1fc75c86c4ca0280f13d336a21
-    - name: frost_guardian_free_Frame_20
+    - name: Frame_20
       frameIndex: 20
+      additiveSortOrder: 0
       cellRect:
         x: 57
         y: 18
         width: 93
         height: 92
       spriteId: 7fd41ee0dd194314684f6d977959024a
-    - name: frost_guardian_free_Frame_21
+    - name: Frame_21
       frameIndex: 21
+      additiveSortOrder: 0
       cellRect:
         x: 57
         y: 18
         width: 93
         height: 92
       spriteId: fb81e15aec93ace46bf4f62d6087fed5
-    - name: frost_guardian_free_Frame_22
+    - name: Frame_22
       frameIndex: 22
+      additiveSortOrder: 0
       cellRect:
         x: 5
         y: 18
         width: 136
         height: 86
       spriteId: 3dfe46945111da943bc32d43a4280f6e
-    - name: frost_guardian_free_Frame_23
+    - name: Frame_23
       frameIndex: 23
+      additiveSortOrder: 0
       cellRect:
         x: 3
         y: 18
         width: 138
         height: 86
       spriteId: c6be5d7eac0dd4c4388ca48e4b9227b9
-    - name: frost_guardian_free_Frame_24
+    - name: Frame_24
       frameIndex: 24
+      additiveSortOrder: 0
       cellRect:
         x: 3
         y: 18
         width: 138
         height: 86
       spriteId: 9a3573140f070f945ad3b4472ac1fa1f
-    - name: frost_guardian_free_Frame_25
+    - name: Frame_25
       frameIndex: 25
+      additiveSortOrder: 0
       cellRect:
         x: 43
         y: 18
         width: 83
         height: 89
       spriteId: 4bd1d92f7a91cf64191c506ae56188b4
-    - name: frost_guardian_free_Frame_26
+    - name: Frame_26
       frameIndex: 26
+      additiveSortOrder: 0
       cellRect:
         x: 67
         y: 18
         width: 51
         height: 92
       spriteId: 305d877159d52c041a0609427d3baa28
-    - name: frost_guardian_free_Frame_27
+    - name: Frame_27
       frameIndex: 27
+      additiveSortOrder: 0
       cellRect:
         x: 67
         y: 18
         width: 56
         height: 93
       spriteId: 497a3691a31962945a7fe492f18cc8fc
-    - name: frost_guardian_free_Frame_28
+    - name: Frame_28
       frameIndex: 28
+      additiveSortOrder: 0
       cellRect:
         x: 55
         y: 18
         width: 71
         height: 90
       spriteId: ddf5359aa097fda40ac9eeb6dc158527
-    - name: frost_guardian_free_Frame_29
+    - name: Frame_29
       frameIndex: 29
+      additiveSortOrder: 0
       cellRect:
         x: 56
         y: 18
         width: 79
         height: 92
       spriteId: 68b6478854939fa468ed4d9e4d30df2c
-    - name: frost_guardian_free_Frame_30
+    - name: Frame_30
       frameIndex: 30
+      additiveSortOrder: 0
       cellRect:
         x: 57
         y: 18
         width: 79
         height: 91
       spriteId: 1185fc9fc46c88c4c9c5d2a182c4ab63
-    - name: frost_guardian_free_Frame_31
+    - name: Frame_31
       frameIndex: 31
+      additiveSortOrder: 0
       cellRect:
         x: 60
         y: 18
         width: 76
         height: 92
       spriteId: 5624576136f61e54bbfe70bafd4a9f47
-    - name: frost_guardian_free_Frame_32
+    - name: Frame_32
       frameIndex: 32
+      additiveSortOrder: 0
       cellRect:
         x: 64
         y: 18
         width: 76
         height: 92
       spriteId: c92b3d7732fba104e99f768d76e07ff0
-    - name: frost_guardian_free_Frame_33
+    - name: Frame_33
       frameIndex: 33
+      additiveSortOrder: 0
       cellRect:
         x: 65
         y: 18
         width: 76
         height: 92
       spriteId: 4af1bf804f364204a84d5512260c4c85
-    - name: frost_guardian_free_Frame_34
+    - name: Frame_34
       frameIndex: 34
+      additiveSortOrder: 0
       cellRect:
         x: 64
         y: 18
         width: 76
         height: 92
       spriteId: 2503d818b573dfe4eac7d53d08acb4d2
-    - name: frost_guardian_free_Frame_35
+    - name: Frame_35
       frameIndex: 35
+      additiveSortOrder: 0
       cellRect:
         x: 60
         y: 18
         width: 76
         height: 92
       spriteId: ec76619d83c4abb4ca6962fc12c412e9
-    - name: frost_guardian_free_Frame_36
+    - name: Frame_36
       frameIndex: 36
+      additiveSortOrder: 0
       cellRect:
         x: 56
         y: 18
         width: 79
         height: 92
       spriteId: 08230753b8927c342a4d3b1b7fcb3d5c
-    - name: frost_guardian_free_Frame_37
+    - name: Frame_37
       frameIndex: 37
+      additiveSortOrder: 0
       cellRect:
         x: 56
         y: 18
         width: 79
         height: 92
       spriteId: e501d22193eb49e4a8890531def10f8c
-    - name: frost_guardian_free_Frame_38
+    - name: Frame_38
       frameIndex: 38
+      additiveSortOrder: 0
       cellRect:
         x: 60
         y: 18
         width: 70
         height: 91
       spriteId: ec2196cdb431dd9499cb42fbfb9d7200
-    - name: frost_guardian_free_Frame_39
+    - name: Frame_39
       frameIndex: 39
+      additiveSortOrder: 0
       cellRect:
         x: 61
         y: 18
         width: 67
         height: 92
       spriteId: ed3e4ecc5e2d93446b03354b77fb9501
-    - name: frost_guardian_free_Frame_40
+    - name: Frame_40
       frameIndex: 40
+      additiveSortOrder: 0
       cellRect:
         x: 63
         y: 18
         width: 69
         height: 89
       spriteId: 82d8e032f410dce4187e23b55aa34da9
-    - name: frost_guardian_free_Frame_41
+    - name: Frame_41
       frameIndex: 41
+      additiveSortOrder: 0
       cellRect:
         x: 51
         y: 18
         width: 102
         height: 90
       spriteId: 262b59a38c556784b988e5ad31d65fd5
-    - name: frost_guardian_free_Frame_42
+    - name: Frame_42
       frameIndex: 42
+      additiveSortOrder: 0
       cellRect:
         x: 40
         y: 18
         width: 116
         height: 90
       spriteId: 59fd016aff600a149bf1dc27622bc604
-    - name: frost_guardian_free_Frame_43
+    - name: Frame_43
       frameIndex: 43
+      additiveSortOrder: 0
       cellRect:
         x: 40
         y: 18
         width: 118
         height: 90
       spriteId: ccf92113adcd2934d812016a629787e6
-    - name: frost_guardian_free_Frame_44
+    - name: Frame_44
       frameIndex: 44
+      additiveSortOrder: 0
       cellRect:
         x: 41
         y: 17
         width: 113
         height: 78
       spriteId: 5378709f0c4af2e448bee45d89a8a99e
-    - name: frost_guardian_free_Frame_45
+    - name: Frame_45
       frameIndex: 45
+      additiveSortOrder: 0
       cellRect:
         x: 10
         y: 17
         width: 163
         height: 78
       spriteId: 874c43621b888314592bf08e48c6ccd1
-    - name: frost_guardian_free_Frame_46
+    - name: Frame_46
       frameIndex: 46
+      additiveSortOrder: 0
       cellRect:
         x: 4
         y: 17
         width: 183
         height: 78
       spriteId: ca5b391f04753e84aa321a753371af98
-    - name: frost_guardian_free_Frame_47
+    - name: Frame_47
       frameIndex: 47
+      additiveSortOrder: 0
       cellRect:
         x: 4
         y: 17
         width: 183
         height: 73
       spriteId: 84181a70eb2698347872d5e5b7558bd4
-    - name: frost_guardian_free_Frame_48
+    - name: Frame_48
       frameIndex: 48
+      additiveSortOrder: 0
       cellRect:
         x: 4
         y: 17
         width: 183
         height: 55
       spriteId: 7b7705eef609a3840b1afab524d61b36
-    - name: frost_guardian_free_Frame_49
+    - name: Frame_49
       frameIndex: 49
+      additiveSortOrder: 0
       cellRect:
         x: 20
         y: 17
         width: 161
         height: 17
       spriteId: 75eb00ea6c40edd4b967b86bbc78d299
-    - name: frost_guardian_free_Frame_50
+    - name: Frame_50
       frameIndex: 50
+      additiveSortOrder: 0
       cellRect:
         x: 22
         y: 16
         width: 155
         height: 14
       spriteId: 10851644c810d6f48ac51ba6e074d57a
-    - name: frost_guardian_free_Frame_51
+    - name: Frame_51
       frameIndex: 51
+      additiveSortOrder: 0
       cellRect:
         x: 46
         y: 15
         width: 105
         height: 15
       spriteId: f5e201f4d4c53684ca1dedfab9e94b44
-    - name: frost_guardian_free_Frame_52
+    - name: Frame_52
       frameIndex: 52
+      additiveSortOrder: 0
       cellRect:
         x: 46
         y: 15
@@ -1615,9 +1733,13 @@ ScriptedImporter:
         height: 15
       spriteId: 94ed0f25d15d8244fb6b64ea01b7820c
     linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
     parentIndex: -1
+  tileSets: []
   platformSettings: []
   generatePhysicsShape: 0
   secondarySpriteTextures: []
   spritePackingTag: 
   canvasSize: {x: 192, y: 128}
+  previousTextureSize: {x: 1024, y: 1024}

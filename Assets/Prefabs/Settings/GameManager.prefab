@@ -18,7 +18,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &8531652018614949471
 RectTransform:
   m_ObjectHideFlags: 0
@@ -78,7 +78,7 @@ MonoBehaviour:
   m_PixelsPerUnitMultiplier: 1
 --- !u!95 &6762285389911868150
 Animator:
-  serializedVersion: 5
+  serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -92,6 +92,7 @@ Animator:
   m_ApplyRootMotion: 0
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
   m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
@@ -246,11 +247,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Prefab_Explosion: {fileID: 4718461704227563348, guid: 70226b1a60374054e8346ed8304995e1, type: 3}
   chancePlayLoadSound: 0.637
+  chancePlaySecondDeathSound: 0.5
   hasDied: 0
   gameState: 0
   score: 0
   highScore: 0
-  pointsBaseEnemy: 100
   pointsCoinBronze: 10
   pointsCoinSilver: 25
   pointsCoinGold: 50

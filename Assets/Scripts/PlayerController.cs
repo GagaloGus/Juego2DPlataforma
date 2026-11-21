@@ -192,7 +192,7 @@ public class PlayerController : MonoBehaviour
     {
         if (!isGrounded) //En el aire
         {
-            playerMoveState = rb.velocity.y < 0 ? PlayerMoveStates.JumpDown : PlayerMoveStates.JumpUp;
+            playerMoveState = rb.linearVelocity.y < 0 ? PlayerMoveStates.JumpDown : PlayerMoveStates.JumpUp;
             isRunning = false;
             isSliding = false;
         }
@@ -280,7 +280,7 @@ public class PlayerController : MonoBehaviour
         float currentMaxSpeed = maxSpeed * currentSpeedMult;
 
         //Velocidad la transforma en dimensiones locales
-        localVel = transform.InverseTransformDirection(rb.velocity);
+        localVel = transform.InverseTransformDirection(rb.linearVelocity);
 
         //Evita que el jugador se mueva al atacar
         if (!isAttacking)
@@ -291,14 +291,14 @@ public class PlayerController : MonoBehaviour
         localVel.x = Mathf.Clamp(localVel.x, -currentMaxSpeed, currentMaxSpeed);
 
         //Vuelve a transformar a dimensiones globales
-        rb.velocity = transform.TransformDirection(localVel);
+        rb.linearVelocity = transform.TransformDirection(localVel);
 
         // Friccion solo cuando deja de moverse
         if (isGrounded && Mathf.Abs(inputX) < 0.01f)
         {
-            rb.velocity = new Vector2(
-                Mathf.MoveTowards(rb.velocity.x, 0, friction * Time.fixedDeltaTime),
-                rb.velocity.y
+            rb.linearVelocity = new Vector2(
+                Mathf.MoveTowards(rb.linearVelocity.x, 0, friction * Time.fixedDeltaTime),
+                rb.linearVelocity.y
             );
         }
     }
@@ -339,7 +339,7 @@ public class PlayerController : MonoBehaviour
         rb.constraints = RigidbodyConstraints2D.None;
 
         //Lanzar y rotar al player
-        rb.velocity = bounceDir * multVel;
+        rb.linearVelocity = bounceDir * multVel;
         rb.angularVelocity = -3000;
         rb.gravityScale = gravityScale;
 
@@ -351,9 +351,9 @@ public class PlayerController : MonoBehaviour
         Casco.position = transform.position;
         Espada.position = transform.position;
 
-        Casco.GetComponent<Rigidbody2D>().velocity = new Vector2(dirX * 0.9f, 0.1f) * multVel;
+        Casco.GetComponent<Rigidbody2D>().linearVelocity = new Vector2(dirX * 0.9f, 0.1f) * multVel;
         Casco.GetComponent<Rigidbody2D>().angularVelocity = Random.Range(-3f, 3f) * 1000;
-        Espada.GetComponent<Rigidbody2D>().velocity = new Vector2(dirX * 0.1f, 0.9f) * multVel;
+        Espada.GetComponent<Rigidbody2D>().linearVelocity = new Vector2(dirX * 0.1f, 0.9f) * multVel;
         Espada.GetComponent<Rigidbody2D>().angularVelocity = Random.Range(-3f, 3f) * 1000;
     }
 
@@ -363,7 +363,7 @@ public class PlayerController : MonoBehaviour
         canMove = false;
         CoolFunctions.InvokeDelayed(this, frozenTime, () => { canMove = true; });
 
-        rb.velocity = Vector2.zero;
+        rb.linearVelocity = Vector2.zero;
         rb.AddForce(dir.normalized * mult, ForceMode2D.Impulse);
     }
 

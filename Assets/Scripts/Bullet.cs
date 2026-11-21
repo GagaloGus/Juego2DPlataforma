@@ -20,7 +20,7 @@ public class Bullet : MonoBehaviour
         Vector3 direction = player.transform.position - parent.transform.position + Vector3.up * (dist / 3);
         direction.Normalize();
 
-        rb.velocity = direction * bulletSpeed;
+        rb.linearVelocity = direction * bulletSpeed;
     }
 
     private void OnTriggerEnter2D(Collider2D collision)

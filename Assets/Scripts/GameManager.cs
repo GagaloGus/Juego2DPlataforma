@@ -201,7 +201,7 @@ public class GameManager : MonoBehaviour
 
         lastDeathAudio = clip;
 
-        CoolFunctions.InvokeDelayed(this, Mathf.Clamp(length - 0.15f, 0, 8), () =>
+        CoolFunctions.InvokeDelayed(this, Mathf.Clamp(length, 0, 8), () =>
         {
             ResetRun();
             ChangeSceneWithTransition(SceneManager.GetActiveScene().name);
